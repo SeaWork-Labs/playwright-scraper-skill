@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "Playwright 隐身网页抓取，支持反爬绕过与验证码处理"
+}
